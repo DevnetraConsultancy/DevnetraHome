@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-logo-white-text.svg">
-  <img src="docs/brand/devnetra-logo-dark-text.svg" width="150" alt="Devnetra logo">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-main-white.svg">
+  <img src="docs/brand/devnetra-main-black.svg" width="320" alt="Devnetra Consultancy">
 </picture>
 
 # Devnetra
@@ -16,7 +16,7 @@
 <a href="https://devnetra.vercel.app"><img src="docs/button.svg" alt="Open devnetra.vercel.app" height="48"></a>
 
 [![Live](https://img.shields.io/badge/live-devnetra.vercel.app-0f766e?style=flat-square)](https://devnetra.vercel.app)
-![products](https://img.shields.io/badge/products-12-0f766e?style=flat-square)
+![products](https://img.shields.io/badge/products-9-0f766e?style=flat-square)
 ![Next.js](https://img.shields.io/badge/Next.js-static-000?style=flat-square&logo=nextdotjs&logoColor=white)
 [![Stars](https://img.shields.io/github/stars/DevnetraConsultancy/DevnetraHome?style=flat-square&color=c9a24b)](https://github.com/DevnetraConsultancy/DevnetraHome/stargazers)
 
@@ -28,7 +28,7 @@
 
 <br>
 
-<img src="docs/showcase/home.webp" alt="The Devnetra product page with Kshan selected" width="100%">
+<img src="docs/showcase/home.webp" alt="The Devnetra home page: nine coloured strips, one for each product, with Sentinel open" width="100%">
 
 </div>
 
@@ -39,11 +39,6 @@
 <table>
 <tr><th colspan="3" align="left"><br>Browser Extensions</th></tr>
 <tr>
-<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Kshan"><img src="docs/logos/kshan.png" width="36" height="36" alt="Kshan logo"></a></td>
-<td width="190"><a href="https://github.com/DevnetraConsultancy/Kshan"><b>Kshan</b></a></td>
-<td width="584">Screenshots of any area or a whole page, in one click</td>
-</tr>
-<tr>
 <td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Sutra-Fast-Bookmark-Manager"><img src="docs/logos/sutra.png" width="36" height="36" alt="Sutra logo"></a></td>
 <td width="190"><a href="https://github.com/DevnetraConsultancy/Sutra-Fast-Bookmark-Manager"><b>Sutra</b></a></td>
 <td width="584">A fast, private new tab with your bookmarks in groups</td>
@@ -53,6 +48,16 @@
 <td width="190"><a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler"><b>Smriti</b></a></td>
 <td width="584">A private form filler: one click fills the whole form</td>
 </tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Kshan"><img src="docs/logos/kshan.png" width="36" height="36" alt="Kshan logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Kshan"><b>Kshan</b></a></td>
+<td width="584">Screenshots of any area or a whole page, in one click</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Vismriti"><img src="docs/logos/vismriti.png" width="36" height="36" alt="Vismriti logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Vismriti"><b>Vismriti</b></a></td>
+<td width="584">A cache cleaner that keeps you signed in</td>
+</tr>
 <tr><th colspan="3" align="left"><br>Windows Software</th></tr>
 <tr>
 <td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/NDM-Nee-Download-Manager"><img src="docs/logos/ndm.png" width="36" height="36" alt="NDM logo"></a></td>
@@ -61,29 +66,9 @@
 </tr>
 <tr><th colspan="3" align="left"><br>Learning and Exams</th></tr>
 <tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/geography/"><img src="docs/logos/geoonline.png" width="36" height="36" alt="GeoOnline logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/geography/"><b>GeoOnline</b></a></td>
-<td width="584">A map atlas and quiz for UPSC</td>
-</tr>
-<tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/polity"><img src="docs/logos/polity.png" width="36" height="36" alt="Polity Master logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/polity"><b>Polity&nbsp;Master</b></a></td>
-<td width="584">The whole Indian Polity syllabus, in Bengali</td>
-</tr>
-<tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/math"><img src="docs/logos/math.png" width="36" height="36" alt="Math Champion logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/math"><b>Math&nbsp;Champion</b></a></td>
-<td width="584">Quantitative aptitude for SSC, with every step shown</td>
-</tr>
-<tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/reasoning"><img src="docs/logos/reasoning.png" width="36" height="36" alt="Reasoning Master logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/reasoning"><b>Reasoning&nbsp;Master</b></a></td>
-<td width="584">Verbal and non-verbal reasoning, in Bengali</td>
-</tr>
-<tr>
-<td width="64" align="center"><a href="https://devnetra-study.pages.dev/static-gk"><img src="docs/logos/sgk.png" width="36" height="36" alt="Static GK logo"></a></td>
-<td width="190"><a href="https://devnetra-study.pages.dev/static-gk"><b>Static&nbsp;GK</b></a></td>
-<td width="584">Static GK to learn, revise and quiz, in Bengali</td>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/"><img src="docs/logos/sentinel.png" width="36" height="36" alt="Sentinel logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/"><b>Sentinel</b></a></td>
+<td width="584">Geography, polity, maths, reasoning and static GK in one app</td>
 </tr>
 <tr>
 <td width="64" align="center"><a href="https://neeline.vercel.app"><img src="docs/logos/neeline.png" width="36" height="36" alt="NeeLine logo"></a></td>
@@ -107,8 +92,8 @@
 
 <table>
 <tr>
-<td width="50%"><img src="docs/showcase/geoonline.webp" alt="GeoOnline on the product page"><p align="center"><sub><b>GeoOnline</b> · each feature has its own slide</sub></p></td>
-<td width="50%"><img src="docs/showcase/static-gk.webp" alt="Static GK on the product page"><p align="center"><sub><b>Static GK</b> · colours follow the product</sub></p></td>
+<td width="50%"><img src="docs/showcase/sentinel.webp" alt="The Sentinel section with its five subjects"><p align="center"><sub><b>Sentinel</b> · five subjects, each with its own screenshots</sub></p></td>
+<td width="50%"><img src="docs/showcase/sutra.webp" alt="The Sutra section"><p align="center"><sub><b>Sutra</b> · pick a feature to see its screenshot</sub></p></td>
 </tr>
 </table>
 
@@ -116,12 +101,12 @@
 
 <details>
 <summary><b>Which products are free and open source?</b></summary>
-<br>Kshan, Sutra and NDM are released under the MIT License. Their code is on GitHub.
+<br>Sutra, Kshan, Vismriti and NDM are released under the MIT License. Their code is on GitHub.
 </details>
 
 <details>
 <summary><b>Which need an account?</b></summary>
-<br>GodWatch and FamilyVista use Google sign-in. NeeLine also has a guest mode. The study sites need no account.
+<br>GodWatch and FamilyVista use Google sign-in. NeeLine also has a guest mode. Sentinel needs no account.
 </details>
 
 <details>
@@ -138,21 +123,22 @@ npm run dev         # http://localhost:3000
 
 | Path | What it holds |
 | --- | --- |
-| `lib/products.js` | Every product: text, links, colours and slides |
-| `components/Showcase.js` | The list and the preview |
+| `lib/products.js` | Every product: text, links, colours and screenshots |
+| `components/Showcase.js` | The opening wall, the product sections and the dock |
 | `public/shots/` | Screenshots |
 | `public/icons/` | Product icons |
+| `lib/sizes.json` | Width and height of each screenshot |
 
-To add a product, add an entry to `lib/products.js` and its images to `public/`.
+To add a product, add an entry to `lib/products.js`, its images to `public/` and their sizes to `lib/sizes.json`.
 
 ## About
 
 <table>
   <tr>
-    <td width="170" align="center" valign="middle">
+    <td width="270" align="center" valign="middle">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-logo-white-text.svg">
-        <img src="docs/brand/devnetra-logo-dark-text.svg" alt="Devnetra Consultancy" width="140">
+        <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-main-white.svg">
+        <img src="docs/brand/devnetra-main-black.svg" alt="Devnetra Consultancy" width="240">
       </picture>
     </td>
     <td valign="middle">
