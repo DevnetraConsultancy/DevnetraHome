@@ -3,7 +3,7 @@ import './globals.css';
 
 const face = Space_Grotesk({ subsets: ['latin'], weight: ['400', '500', '700'], display: 'swap', variable: '--face' });
 const title = 'Devnetra Consultancy: software for your browser, your desktop and your studies';
-const description = 'Sutra, Smriti, Kshan, Vismriti, Sentinel, NDM, NeeLine, GodWatch and FamilyVista, with screenshots of each.';
+const description = 'GodWatch, NeeLine, FamilyVista, NDM, Sutra, Smriti, Kshan, Vismriti and Sentinel, with screenshots of each.';
 
 export const metadata = {
   metadataBase: new URL('https://devnetra.vercel.app'),
